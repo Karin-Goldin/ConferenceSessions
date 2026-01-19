@@ -1,0 +1,156 @@
+[
+  {
+    "id": "s1",
+    "title": "Modern React Patterns",
+    "speaker": "Danielle Cohen",
+    "track": "Frontend",
+    "startTime": "2025-05-20T09:00:00Z",
+    "endTime": "2025-05-20T09:45:00Z",
+    "room": "Hall A",
+    "description": "Learn modern patterns for building large-scale React applications."
+  },
+  {
+    "id": "s2",
+    "title": "TypeScript Tips You’ll Actually Use",
+    "speaker": "Noam Levi",
+    "track": "Frontend",
+    "startTime": "2025-05-20T10:00:00Z",
+    "endTime": "2025-05-20T10:45:00Z",
+    "room": "Hall B",
+    "description": "Practical TypeScript patterns for everyday front-end work."
+  },
+  {
+    "id": "s3",
+    "title": "API Design for Busy Teams",
+    "speaker": "Maya Ron",
+    "track": "Backend",
+    "startTime": "2025-05-20T11:00:00Z",
+    "endTime": "2025-05-20T11:45:00Z",
+    "room": "Hall C",
+    "description": "Design resilient APIs with versioning, contracts, and good defaults."
+  },
+
+  {
+    "id": "s4",
+    "title": "Advanced CSS Layout Techniques",
+    "speaker": "Lior Ben-David",
+    "track": "Frontend",
+    "startTime": "2025-05-20T12:00:00Z",
+    "endTime": "2025-05-20T12:45:00Z",
+    "room": "Hall A",
+    "description": "Modern layout strategies using Grid, Flexbox, and container queries."
+  },
+  {
+    "id": "s5",
+    "title": "Building Accessible Web Apps",
+    "speaker": "Tamar Klein",
+    "track": "Frontend",
+    "startTime": "2025-05-20T13:00:00Z",
+    "endTime": "2025-05-20T13:45:00Z",
+    "room": "Hall B",
+    "description": "Practical accessibility techniques that improve usability for everyone."
+  },
+  {
+    "id": "s6",
+    "title": "Node.js Performance at Scale",
+    "speaker": "Oren Shapiro",
+    "track": "Backend",
+    "startTime": "2025-05-20T14:00:00Z",
+    "endTime": "2025-05-20T14:45:00Z",
+    "room": "Hall C",
+    "description": "Improve throughput and latency in high-load Node.js systems."
+  },
+  {
+    "id": "s7",
+    "title": "Event-Driven Architecture in Practice",
+    "speaker": "Yael Mor",
+    "track": "Backend",
+    "startTime": "2025-05-20T15:00:00Z",
+    "endTime": "2025-05-20T15:45:00Z",
+    "room": "Hall C",
+    "description": "Designing scalable systems using events and message brokers."
+  },
+
+  {
+    "id": "s8",
+    "title": "Kubernetes for Frontend Developers",
+    "speaker": "Eyal Peretz",
+    "track": "DevOps",
+    "startTime": "2025-05-20T09:00:00Z",
+    "endTime": "2025-05-20T09:45:00Z",
+    "room": "Hall D",
+    "description": "Understand Kubernetes concepts without becoming a DevOps expert."
+  },
+  {
+    "id": "s9",
+    "title": "CI/CD Pipelines That Actually Work",
+    "speaker": "Dana Azulay",
+    "track": "DevOps",
+    "startTime": "2025-05-20T10:00:00Z",
+    "endTime": "2025-05-20T10:45:00Z",
+    "room": "Hall D",
+    "description": "Build reliable pipelines for faster and safer deployments."
+  },
+  {
+    "id": "s10",
+    "title": "Monitoring and Observability 101",
+    "speaker": "Gilad Harari",
+    "track": "DevOps",
+    "startTime": "2025-05-20T11:00:00Z",
+    "endTime": "2025-05-20T11:45:00Z",
+    "room": "Hall D",
+    "description": "Learn how to monitor production systems effectively."
+  },
+
+  {
+    "id": "s11",
+    "title": "Intro to Machine Learning for Developers",
+    "speaker": "Shir Atias",
+    "track": "AI",
+    "startTime": "2025-05-20T12:00:00Z",
+    "endTime": "2025-05-20T12:45:00Z",
+    "room": "Hall E",
+    "description": "Understand core ML concepts without heavy math."
+  },
+  {
+    "id": "s12",
+    "title": "Using LLMs in Real Products",
+    "speaker": "Amit Bar-On",
+    "track": "AI",
+    "startTime": "2025-05-20T13:00:00Z",
+    "endTime": "2025-05-20T13:45:00Z",
+    "room": "Hall E",
+    "description": "Practical patterns for integrating large language models."
+  },
+  {
+    "id": "s13",
+    "title": "Prompt Engineering Best Practices",
+    "speaker": "Neta Rosen",
+    "track": "AI",
+    "startTime": "2025-05-20T14:00:00Z",
+    "endTime": "2025-05-20T14:45:00Z",
+    "room": "Hall E",
+    "description": "Write better prompts for more predictable AI results."
+  },
+
+  {
+    "id": "s14",
+    "title": "Design Systems at Scale",
+    "speaker": "Ronit Weiss",
+    "track": "Frontend",
+    "startTime": "2025-05-20T15:00:00Z",
+    "endTime": "2025-05-20T15:45:00Z",
+    "room": "Hall A",
+    "description": "Building and maintaining design systems across large teams."
+  },
+  {
+    "id": "s15",
+    "title": "Database Indexing Deep Dive",
+    "speaker": "Itay Gold",
+    "track": "Backend",
+    "startTime": "2025-05-20T16:00:00Z",
+    "endTime": "2025-05-20T16:45:00Z",
+    "room": "Hall C",
+    "description": "Improve query performance with proper indexing strategies."
+  }
+]
