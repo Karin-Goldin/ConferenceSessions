@@ -18,14 +18,6 @@ A Next.js web application for browsing and managing conference sessions. Users c
 
 - **Client Components for Interactivity**: The filtering and search functionality (`SessionsListClient`) is implemented as a Client Component because it requires user interaction (typing, selecting dropdowns) and maintains local state. The filtered results are computed client-side using React's `useMemo` hook.
 
-### Why Client-Side Filtering?
-
-I chose client-side filtering for the following reasons:
-
-1. **Simplicity**: With a static JSON file containing 15 sessions, client-side filtering is fast and doesn't require API calls or server round-trips.
-2. **Instant Feedback**: Users get immediate results as they type or change filters, providing a better UX.
-3. **Reduced Server Load**: No need to handle filter queries on the server.
-
 **Trade-off**: If the dataset grows significantly (hundreds or thousands of sessions), server-side filtering with URL query parameters would be more appropriate for performance.
 
 ### Agenda State Management
